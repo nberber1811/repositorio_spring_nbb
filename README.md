@@ -7,3 +7,5 @@ Los microservicios son más complejos de implementar pero te ofrecen una mayor f
 
 # Diferencia entre frontend y backend
 El frontend es la parte gráfica de una aplicación que va dirigida a los clientes o usuarios que la usen. Mientras que el backend es toda la lógica que hay detrás de la aplicación.
+
+V 2.0
